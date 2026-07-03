@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+  <link rel="stylesheet" href="{{ '/assets/css/book.css' | relative_url }}">
+</head>
+<body>
+  <header class="book-header">
+    <a class="book-brand" href="{{ '/' | relative_url }}">Claude Code <span>for Clinicians</span></a>
+    {% if page.chapter_label %}<span class="book-chapter-tag">{{ page.chapter_label }}</span>{% endif %}
+  </header>
+
+  <main class="book-main">
+    {{ content }}
+  </main>
+
+  {% if page.prev_url or page.next_url %}
+  <nav class="book-pager">
+    {% if page.prev_url %}
+      <a class="prev" href="{{ page.prev_url | relative_url }}">&larr; {{ page.prev_title }}</a>
+    {% else %}<span></span>{% endif %}
+    <a class="toc" href="{{ '/toc/' | relative_url }}">Contents</a>
+    {% if page.next_url %}
+      <a class="next" href="{{ page.next_url | relative_url }}">{{ page.next_title }} &rarr;</a>
+    {% else %}<span></span>{% endif %}
+  </nav>
+  {% endif %}
+
+  <footer class="book-footer">King Hussein Cancer Center &middot; AI Office &middot; CCI Curriculum &middot; 2026</footer>
+</body>
+</html>

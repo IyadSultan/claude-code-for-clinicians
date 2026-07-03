@@ -1,0 +1,9 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+.sass-cache/
+Gemfile.lock
+.DS_Store
+assets/cover/concepts/

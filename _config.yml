@@ -1,0 +1,25 @@
+title: Claude Code for Clinicians
+description: >-
+  A clinician's field guide to building software with an AI agent — written
+  from the AI Office of King Hussein Cancer Center.
+author: Iyad Sultan, MD
+theme: minima
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# EDIT ME before deploying:
+# - If this is its own repo served at https://<user>.github.io/<repo>/, set
+#   baseurl to "/<repo>" and url to "https://<user>.github.io".
+# - If it lives at a custom domain (e.g. claudecodebook.com), set baseurl to ""
+#   and url to "https://claudecodebook.com", and add a CNAME file.
+url: "https://IyadSultan.github.io"
+baseurl: "/claude-code-for-clinicians"
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - "*.py"
+  - assets/cover/concepts
